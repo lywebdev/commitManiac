@@ -1,0 +1,14 @@
+# CommitManiac greenhouse log
+
+Date: 2026-12-09
+Path: contents/2026/december/09.txt
+Signal: daily green spark
+
+Daily fact:
+A boring daily task becomes reliable when it has no external API in its critical path.
+
+Ritual:
+Leave a readable artifact instead of a random blob.
+
+Seed: cm-20261209-79f29316eab3
+Run: 48356449125-1
