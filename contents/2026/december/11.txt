@@ -1,0 +1,14 @@
+# CommitManiac greenhouse log
+
+Date: 2026-12-11
+Path: contents/2026/december/11.txt
+Signal: steady commit trace
+
+Daily fact:
+A commit hash changes when any tracked byte in its tree or metadata changes.
+
+Ritual:
+Commit the signal, not the noise.
+
+Seed: cm-20261211-175673f23f80
+Run: 48862841967-1
