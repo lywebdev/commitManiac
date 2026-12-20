@@ -1,0 +1,14 @@
+# CommitManiac greenhouse log
+
+Date: 2026-12-20
+Path: contents/2026/december/20.txt
+Signal: fresh leaf on the graph
+
+Daily fact:
+Small commits are easier to review, revert, and explain than large mixed changes.
+
+Ritual:
+Write one honest line, save it, and move on.
+
+Seed: cm-20261220-f12c17f5186e
+Run: 50608281402-1
