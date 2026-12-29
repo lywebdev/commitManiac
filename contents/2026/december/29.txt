@@ -1,0 +1,14 @@
+# CommitManiac greenhouse log
+
+Date: 2026-12-29
+Path: contents/2026/december/29.txt
+Signal: automation footprint
+
+Daily fact:
+Git stores snapshots, not file-by-file diffs, and then compresses similar objects efficiently.
+
+Ritual:
+Keep the habit free, local, and easy to restart.
+
+Seed: cm-20261229-89859588ea61
+Run: 52509790072-1
